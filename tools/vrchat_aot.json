@@ -1,0 +1,282 @@
+{
+ "_note": "VRChat PC Offline Testing Mode AOT module set (Mac dev host and visionOS xros).",
+ "original": {
+  "path": "${SKYRIM_ASSET_ROOT}/VRChat.exe",
+  "sha256": "f43f69dcf49b3147876373a51dc8ff25631bba2684931d4cc11f404413223d0b"
+ },
+ "prepared": {
+  "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/VRChat.exe",
+  "sha256": "f43f69dcf49b3147876373a51dc8ff25631bba2684931d4cc11f404413223d0b"
+ },
+ "exe": {
+  "base": "0x7000000000",
+  "part_mb": 16,
+  "splits": null,
+  "roots": null
+ },
+ "dlls": [
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/UnityPlayer.dll",
+   "sha256": "411517d4d47c61ae9571b032ed9e6b20e8b4f1417b4c4ed20eab9f9756597153",
+   "base": "0x70000b0000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_UnityPlayer.dll.txt",
+    "sha256": "08c47fdcf434a2949fcaa16646d2aabd5faaee35d462974142b140606e1dd745"
+   },
+   "roots": null,
+   "part_mb": 80
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/GameAssembly.dll",
+   "sha256": "5dd5f2376150f4d099648c8e36d566620e5e7b01d570ac200977092259541160",
+   "base": "0x7002210000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_GameAssembly.dll.txt",
+    "sha256": "604680bd0aba35b13852e538929b7e0bdb7eb47d0fe955f83114483d05b6128d"
+   },
+   "roots": null,
+   "part_mb": 80
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/baselib.dll",
+   "sha256": "c576110d522c6d4db3fb4856bdccf4bcb268e7be37295e09adc9085c8ef3a850",
+   "base": "0x7011ab0000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_baselib.dll.txt",
+    "sha256": "f6c343e31d54b1fd87f31f46f98cd6e43f9cfe4cdf55f819cae1ec2940d8d7eb"
+   },
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/libsodium.dll",
+   "sha256": "94af6042427703f70f52220956695f55836b96b337cec0a9e5a23ddcb0c3a740",
+   "base": "0x7011af0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/XRSDKOpenVR.dll",
+   "sha256": "faef76e79ece5eaeb2239416468566546148b7db5134cece70fe335ad560de87",
+   "base": "0x7011b50000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_XRSDKOpenVR.dll.txt",
+    "sha256": "6440a7b8048adaebb04450e92a604e7f0044f36dab55ecedc7760f06b85e174e"
+   },
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/msvcp140.dll",
+   "sha256": "0252b3f087712b7fe1ddb3aeb4c391747446cd1a421ffd03ba460fe643e1c48b",
+   "base": "0x7011bf0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/OVRLipSync.dll",
+   "sha256": "2318c42eb806753e340b426d0b83dd3278f5b8d3b851ccf90a5be0ea8e1d2cd3",
+   "base": "0x7011c80000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_OVRLipSync.dll.txt",
+    "sha256": "1a6316ae157f3863d832ef625b06efd82a9b5eaf9e190db8aa897a38e86efd8a"
+   },
+   "roots": null,
+   "part_mb": 80
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/EOSSDK-Win64-Shipping.dll",
+   "sha256": "ab25af350c48856633d671a16e8469277f9acee39186d69fe5b2a26100d738e8",
+   "base": "0x7013910000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_EOSSDK-Win64-Shipping.dll.txt",
+    "sha256": "fc02975b15d597e4b23ebab1e8119ab2c129274593df44ab9a5c9a64c5ea01b3"
+   },
+   "roots": null,
+   "part_mb": 80
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/discord_partner_sdk.dll",
+   "sha256": "1cdcfb3a032fd764fcdb05fcc1accc77f2509aa9a5f662588d9de52bca896ec6",
+   "base": "0x7014c70000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_discord_partner_sdk.dll.txt",
+    "sha256": "ec81eb28b7a8ee704fbd2348fb2aff0149fe7f4ae1b673ebb8a1b1d26680a683"
+   },
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/phonon.dll",
+   "sha256": "dc6da92685318f90b1da8e865a297b5e857355d87c21c20d2dc778f33d748a40",
+   "base": "0x7015830000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_phonon.dll.txt",
+    "sha256": "76c8292680931f1e66c03486cff7d86263b60de555daecef786f07eb6114631d"
+   },
+   "roots": null,
+   "part_mb": 80
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/audioplugin_phonon.dll",
+   "sha256": "62ed41f36cb78ece11bf8cfc74da6c7a434098bf9abf3ba79903ae4774d3f748",
+   "base": "0x7017ad0000",
+   "splits": {
+    "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/splits_audioplugin_phonon.dll.txt",
+    "sha256": "155513dcc1c64c22c7a8d5f017beb75f25ac41ca98ff2862401a8a445f141c11"
+   },
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/AudioPluginOculusSpatializer.dll",
+   "sha256": "93a46239056031d91a6a20028d76ef7e32d762c1d54288c8931205f2a5df6fdd",
+   "base": "0x7017b10000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/AudioPluginInvalidFilter.dll",
+   "sha256": "bb91d2dda697bb387d6d4cdf916733fe6b07b6ae2f3539376f3871fba88b6293",
+   "base": "0x7017de0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/Audio360.dll",
+   "sha256": "d650fac4673d8aac3bd7199eba1b171ff76aa59294bbb8d62c0452d672f3a354",
+   "base": "0x7017e10000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/vrc_image_loader.dll",
+   "sha256": "1862a3aee5fd0689b1a28690c510ba20c8dc6eee404baebaa33a6f3f23ce6814",
+   "base": "0x70180c0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/vrc_fast_crypto.dll",
+   "sha256": "2c456a5d7009ae1566774a9b44dbf0c0470889a5969a317353f281dc4060ded8",
+   "base": "0x7018290000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/vrc_texture_direct_copy.dll",
+   "sha256": "93aecec00707a7e5008a5d9215286032922c73fe7ff1daed8ae36c1f7d7b076a",
+   "base": "0x70182d0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/lib_burst_generated.dll",
+   "sha256": "dce89dc2454c532707596a30901a79b216fbec4b44633be0fed1e4a804044822",
+   "base": "0x7018300000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/nnnoiseless.dll",
+   "sha256": "fbb9f48be39d83bc68f4edf0d1fe69051764170252e257856a3d07dca7688273",
+   "base": "0x7018370000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/opus.dll",
+   "sha256": "16d6bcc4575a887d6626863997f537004407e5243b21ba702585db2cf58bbb87",
+   "base": "0x70184a0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/liblzma.dll",
+   "sha256": "00e66a7d548ebb8b1fc4911f7c11a1ff05ff502e50fae80f65ce786bb0c9ec65",
+   "base": "0x7018530000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/PhotonEncryptorPlugin.dll",
+   "sha256": "cb65b476da42a2edb67bcf474e82f0ecfaa61653756ebdfe0e61e1dfe2338e15",
+   "base": "0x7018570000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/GPUUtilities.dll",
+   "sha256": "956acfec2e9b53fb17f161b91a1e4d5172276ce3c45446e81568d40055a0f317",
+   "base": "0x70185b0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/NativeProcess.dll",
+   "sha256": "598be661a481945a94d2d4c5725407f8c52c7b56834527237dd88e1e5edfe0e2",
+   "base": "0x70185c0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/xaudio2_9redist.dll",
+   "sha256": "0e01f400baa09694cacfd2cfbff0d721c17b56785d2d6e29b6fdd117f70ccc1e",
+   "base": "0x70185d0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/AVProVideo.dll",
+   "sha256": "88e12c57ec9871d3a4b00f946fd6339f8372527fd4f78e39f48ba6a5473e40c2",
+   "base": "0x70186b0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/AVProMovieCapture.dll",
+   "sha256": "31a94acd76b0583d6e81974f5846c79ef0ffca18a04e36aca28becbf5f67d343",
+   "base": "0x70187a0000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/AudioPluginAVProMovieCapture.dll",
+   "sha256": "afd2ddd47805bc5b27ba57575f1c235c8bb8907ba74f7fb1298bb142a29969e8",
+   "base": "0x7018860000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/AVProVideoWinRT.dll",
+   "sha256": "d97200b4eea0882c07202ae626bd7ef2adb09e6f381e140833c267664ee6d7e4",
+   "base": "0x7018890000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/KlakSpout.dll",
+   "sha256": "eaeeae323556e3003d17ac831ee0591339fddf6a8adc947f6bc48062c7eb2368",
+   "base": "0x7018910000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/TrueAudioNext.dll",
+   "sha256": "c7a2c64ef700fb00ca26a71cee527aefafde2b6926b9f40a308489b9769f5612",
+   "base": "0x7018a10000",
+   "splits": null,
+   "roots": null
+  },
+  {
+   "path": "${VXRT_PRIVATE_ROOT}/vrchat/inputs/portmidi.dll",
+   "sha256": "941e44633e473fdb319c664e5f6851c9becbf7250e52e16ca23dce93bd106001",
+   "base": "0x7018f10000",
+   "splits": null,
+   "roots": null
+  }
+ ],
+ "asset_root": "${SKYRIM_ASSET_ROOT}",
+ "dll_roots": [
+  "${VXRT_PRIVATE_ROOT}/vrchat/inputs",
+  "${VXRT_PRIVATE_ROOT}/vrchat/redist",
+  "${SKYRIM_ASSET_ROOT}/VRChat_Data/Plugins/x86_64"
+ ],
+ "jobs": 24
+}
